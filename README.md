@@ -17,6 +17,8 @@
 
 SEO Lead with 8+ years of expertise, successfully managing enterprise, mid-market, and SMB accounts. I bridge the gap between marketing strategy and technical implementation, allowing me to communicate effectively with both business and development teams while delivering exceptional organic growth results.
 
+I also run [Travel Bag Experts](https://travelbagexperts.com/), an independent luggage review site.
+
 > "The best marketers understand both the why and how their products work."
 
 ---
